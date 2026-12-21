@@ -8,5 +8,45 @@
 <body>
     <h1>Git in GitHub</h1>
     <p>Danes bomo pogledali osnove Git-a in GitHub-a.</p>
+
+    <section class="odgovori">
+        <h2>Odgovori za domačo nalogo</h2>
+
+        <p class="vprasanje">1. Kaj je maska podomrežja (Subnet Mask)?</p>
+        <p class="odgovor">32-bitno število, ki določa, kateri del naslova IP označuje omrežje in kateri napravo.</p>
+
+        <p class="vprasanje">2. Zakaj potrebujemo masko podomrežja?</p>
+        <p class="odgovor">Da naprava ve, kateri naslovi so v istem lokalnem omrežju in kdaj mora promet poslati prek usmerjevalnika (privzetega prehoda).</p>
+
+        <p class="vprasanje">3. Iz koliko bitov je sestavljen naslov IPv4?</p>
+        <p class="odgovor">Iz 32 bitov (4 okteti po 8 bitov).</p>
+
+        <p class="vprasanje">4. Iz koliko bitov je sestavljena maska podomrežja?</p>
+        <p class="odgovor">Prav tako iz 32 bitov.</p>
+
+        <p class="vprasanje">5. Na katera dva dela maska podomrežja razdeli naslov IP?</p>
+        <p class="odgovor">Na omrežni del in del za napravo (gostitelja).</p>
+
+        <p class="vprasanje">6. Kaj predstavljajo enice v binarnem zapisu maske podomrežja?</p>
+        <p class="odgovor">Bite omrežnega dela naslova.</p>
+
+        <p class="vprasanje">7. Kaj predstavljajo ničle v binarnem zapisu maske podomrežja?</p>
+        <p class="odgovor">Bite, ki označujejo napravo v omrežju.</p>
+
+        <p class="vprasanje">8. Kako zapišemo masko 255.255.255.0 v binarni obliki?</p>
+        <p class="odgovor">11111111.11111111.11111111.00000000</p>
+
+        <p class="vprasanje">9. Kaj pomeni zapis /24?</p>
+        <p class="odgovor">Da je v maski prvih 24 bitov enic, kar je enako kot 255.255.255.0.</p>
+
+        <p class="vprasanje">10. Koliko uporabnih naslovov IP za naprave omogoča maska 255.255.255.0?</p>
+        <p class="odgovor">254 (2<sup>8</sup> − 2, ker sta naslov omrežja in naslov za razpošiljanje rezervirana).</p>
+
+        <p class="vprasanje">11. Kako ugotovimo, ali sta dva računalnika v istem podomrežju?</p>
+        <p class="odgovor">Oba naslova IP z masko pretvorimo z logičnim IN (AND). Če dobimo enak naslov omrežja, sta v istem podomrežju.</p>
+
+        <p class="vprasanje">12. Ali sta računalnika z naslovoma 192.168.1.15 in 192.168.2.20 pri maski 255.255.255.0 v istem podomrežju?</p>
+        <p class="odgovor">Ne. Prvi spada v omrežje 192.168.1.0, drugi v 192.168.2.0, ker se razlikujeta v tretjem oktetu, ki spada v omrežni del.</p>
+    </section>
 </body>
 </html>
